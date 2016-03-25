@@ -2,8 +2,8 @@
 ## for MicroChip © PIC18F ® microcontrollers
 ![MicroChip](http://gkript.org/PIC-MCU-Chip.png)
 
-_The current mileston is : **0.5**_   
-_Package to download_ : [PicGIM 0.5-0](http://www.gkript.org/resources/PicGIM_05_installer.exe) 
+_The current mileston is : **0.6**_   
+_Package to download_ : [PicGIM 0.6-0](http://www.gkript.org/resources/PicGIM_05_installer.exe) 
 
 ***
 
